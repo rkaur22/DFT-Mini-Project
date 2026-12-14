@@ -229,3 +229,4 @@ __pycache__/
 *.gpw
 *.pyc
 .DS_Store
+.env

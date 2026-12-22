@@ -11,7 +11,8 @@ anion family:
 chalcogenide    517
 oxide           247
 halide          154
-other            90
+pnictide         71
+other            19
 
 share with several MP entries: 26.6%
 share with best entry > 0.05 eV/atom above hull: 6.6%

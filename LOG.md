@@ -29,3 +29,5 @@
 - Hypotheses: (1) main set ~1008; (2) chalcogenide > oxide > halide > other; (3) ~15-25% of main set has best MP entry > 0.05 eV/atom above hull.
 - Built scripts/08_build_dataset.py -> data/processed/main_set.parquet and all_compounds.parquet; provenance in reports/data_provenance.md (MP 2026.09.28).
 - Results: (fill in status counts, main set size, family counts, % above hull).
+- Family check (main set): median delta chalcogenide 0.61, halide 0.62, oxide 0.82, other 0.44 eV; MP above expt in 13-22% of each family; raw MAE 0.73 / 1.06 / 1.02 / 0.68. Oxide error is offset-driven; halide error is scatter-driven (hypothesis, untested).
+- 'other' (n=90): P 20, Sb 21, As 17, N 15, B 10, H 4, Bi 2, C 1. Added pnictide family (N, P, As, Sb, Bi); hydrides too few (4) for own family. Label means 'contains a pnictogen', not strict anion chemistry.

@@ -33,6 +33,8 @@ def family(els):
         return "oxide"
     if s & {"S", "Se", "Te"}:
         return "chalcogenide"
+    if s & {"N", "P", "As", "Sb", "Bi"}:
+        return "pnictide"
     return "other"
 
 def sha(path):
@@ -98,7 +100,7 @@ REP.mkdir(exist_ok=True)
 - Matching: pymatgen reduced formula. One MP entry per formula: lowest energy above hull, ties by number of sites, then material_id.
 - Status counts: {df.status.value_counts().to_dict()}
 - Main set: experimental gap > 0 and MP gap > {PBE_METAL_MAX} eV; n = {len(main)}; fingerprint of sorted formulas: {keyhash}
-- Anion family rule (first match wins): halide > oxide > chalcogenide > other.
+- Anion family rule (first match wins): halide > oxide > chalcogenide > pnictide (N, P, As, Sb, Bi) > other.
 - JARVIS-DFT: downloaded but not used.
 """)
 print("\nsaved main_set.parquet, all_compounds.parquet, reports/data_provenance.md")

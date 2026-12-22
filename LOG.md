@@ -21,3 +21,6 @@
 - 2450 of 4604 (53%) are metals (gap = 0), median gap = 0. Consequence: report metrics
   separately for metals and non-metals; Delta is trivially 0 for compounds metallic in both PBE and experiment.
 - Top 5 largest gaps: (fill in from the command above)
+- Top 5 largest gaps: LiF 11.7, MgF2 11.1, NaF 10.5, RbF 10.4, BeO 10.39 eV. Real wide-gap insulators, not errors.
+- Limitation noted: labels are heterogeneous literature values (optical vs fundamental gaps may be mixed).
+

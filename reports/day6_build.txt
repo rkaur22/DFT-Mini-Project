@@ -1,0 +1,21 @@
+status
+expt_zero    2415
+main         1008
+no_mp        1000
+pbe_metal     181
+
+main set: 1008 | systems: 938
+
+anion family:
+ family
+chalcogenide    517
+oxide           247
+halide          154
+other            90
+
+share with several MP entries: 26.6%
+share with best entry > 0.05 eV/atom above hull: 6.6%
+delta (eV): median 0.629 | MAE of raw MP gap 0.848
+fractional formulas in main set: 0
+
+saved main_set.parquet, all_compounds.parquet, reports/data_provenance.md

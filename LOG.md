@@ -24,3 +24,8 @@
 - Top 5 largest gaps: LiF 11.7, MgF2 11.1, NaF 10.5, RbF 10.4, BeO 10.39 eV. Real wide-gap insulators, not errors.
 - Limitation noted: labels are heterogeneous literature values (optical vs fundamental gaps may be mixed).
 
+
+## Day 6
+- Hypotheses: (1) main set ~1008; (2) chalcogenide > oxide > halide > other; (3) ~15-25% of main set has best MP entry > 0.05 eV/atom above hull.
+- Built scripts/08_build_dataset.py -> data/processed/main_set.parquet and all_compounds.parquet; provenance in reports/data_provenance.md (MP 2026.09.28).
+- Results: (fill in status counts, main set size, family counts, % above hull).

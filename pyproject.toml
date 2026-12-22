@@ -8,8 +8,10 @@ dependencies = [
     "lightgbm>=4.7.0",
     "matminer>=0.10.1",
     "matplotlib>=3.11.2",
+    "mp-api>=0.46.5",
     "pandas>=2.3.3",
     "pyarrow>=26.0.1",
     "pymatgen>=2026.10.24",
+    "python-dotenv>=1.2.4",
     "scikit-learn>=1.9.1",
 ]
